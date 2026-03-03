@@ -1,0 +1,26 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "John",
+            "email": "john@email.com"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "CLI Tool",
+            "description": "Build CLI system",
+            "due_date": "2026-04-01",
+            "user_id": 1
+        }
+    ],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Design CLI",
+            "project_id": 1,
+            "status": "completed"
+        }
+    ]
+}
